@@ -1,0 +1,54 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-11-30",
+ "artists": [
+  "ABBA",
+  "Al Green",
+  "Al Jarreau",
+  "Alan O'Day",
+  "August Red",
+  "Bangles",
+  "Brothers Johnson",
+  "Bruce Cockburn",
+  "Chicago",
+  "Christopher Cross",
+  "Cliff Richard",
+  "Dave Mason",
+  "Elvin Bishop",
+  "Gerry Rafferty",
+  "Isaac Hayes",
+  "Jim Messina",
+  "Kool & The Gang",
+  "Lyle Lovett",
+  "Michael Jackson",
+  "Neil Young",
+  "Pat Benetar",
+  "Paul Davis",
+  "Roberta Flack",
+  "Sheena Easton / Kenny Rogers",
+  "Styx",
+  "TOTO"
+ ]
+}
