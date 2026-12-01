@@ -1,0 +1,58 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-01",
+ "artists": [
+  "5th Dimension",
+  "Albert Hammond",
+  "Ambrosia",
+  "Atlanta Rhythm Section",
+  "Beach Boys",
+  "Bob Welch",
+  "Bread",
+  "Crosby, Stills & Nash",
+  "David Cassidy",
+  "Dr. Hook",
+  "Earth, Wind & Fire",
+  "England Dan & John Ford Coley",
+  "Eric Clapton",
+  "Gallery",
+  "Gilbert O'Sullivan",
+  "Jacksons",
+  "Jim Croce",
+  "Joni Mitchell",
+  "King Harvest",
+  "Michael Bolton",
+  "Michael Miglio",
+  "Paul Davis",
+  "Poco",
+  "Pure Prairie League",
+  "Queen",
+  "Ronnie Milsap",
+  "Steely Dan",
+  "Stephen Bishop",
+  "Toby Beau",
+  "Tommy James"
+ ]
+}
