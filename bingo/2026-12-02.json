@@ -1,0 +1,54 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-02",
+ "artists": [
+  "Andy Gibb",
+  "Art Garfunkel",
+  "August Red",
+  "B.J. Thomas",
+  "Billy Joel",
+  "Bob Welch",
+  "Bread",
+  "Chris Rea",
+  "Crosby, Stills & Nash",
+  "Dave Loggins",
+  "Dave Mason",
+  "Dr. John",
+  "England Dan & John Ford Coley",
+  "Fleetwood Mac",
+  "Gerry Rafferty",
+  "Gladys Knight & The Pips",
+  "Glenn Frey",
+  "Isley Brothers",
+  "Jim Croce",
+  "Phil Collins",
+  "Sheriff",
+  "Steely Dan",
+  "Stevie Nicks",
+  "Stylistics",
+  "Styx",
+  "Temptations"
+ ]
+}
