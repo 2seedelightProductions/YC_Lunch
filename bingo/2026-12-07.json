@@ -1,0 +1,56 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-07",
+ "artists": [
+  "Al Jarreau",
+  "B.B. King",
+  "Bangles",
+  "Chicago",
+  "Chris Rea",
+  "Climax",
+  "Climax Blues Band",
+  "David Cassidy",
+  "Dee Dee Bridgewater",
+  "Dr. Hook",
+  "Elton John",
+  "Elvin Bishop",
+  "Eric Carmen",
+  "Kenny Loggins",
+  "Kenny Rogers",
+  "Patrick Swayze",
+  "Poco",
+  "Pure Prairie League",
+  "Rick Springfield",
+  "Sanford & Townsend",
+  "Seals & Croft",
+  "Seals & Crofts",
+  "Sheryl Crow",
+  "Smokey Robinson",
+  "Stephen Bishop",
+  "Stevie Wonder",
+  "Supertramp",
+  "Supremes"
+ ]
+}
