@@ -1,0 +1,56 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-08",
+ "artists": [
+  "America",
+  "Atlanta Rhythm Section",
+  "Bangles",
+  "Beach Boys",
+  "Bertie Higgins",
+  "Dan Fogelberg",
+  "Dave Loggins",
+  "Dr. Hook",
+  "Eddie Money",
+  "Eric Carmen",
+  "Firefall",
+  "Four Tops",
+  "Harry Chapin",
+  "J.D. Souther",
+  "Kool & The Gang",
+  "Lee Michaels",
+  "Lisa Stansfield",
+  "Little River Band",
+  "Michael McDonald",
+  "Paul McCartney & Wings",
+  "Player",
+  "Richie Furay",
+  "Robert John",
+  "Robert Palmer",
+  "Simon & Garfunkel",
+  "Spinners",
+  "Stylistics",
+  "Three Dog Night"
+ ]
+}
