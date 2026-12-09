@@ -1,0 +1,56 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-09",
+ "artists": [
+  "ABBA",
+  "Al Stewart",
+  "Albert Hammond",
+  "Anne Murray",
+  "Boz Scaggs",
+  "Dan Fogelberg",
+  "David Gates",
+  "Donald Fagen",
+  "Donny Osmond",
+  "Doobie Brothers",
+  "Elvis Presley",
+  "Eric Clapton & Steve Winwood",
+  "Gino Vannelli",
+  "Glenn Frey",
+  "James Brown",
+  "James Taylor",
+  "Jim Messina",
+  "Joe Cocker",
+  "Kenny Rogers",
+  "Leon Ware",
+  "Paul Davis",
+  "Peter Cetera",
+  "Poco",
+  "Randy Crawford",
+  "Robert John",
+  "Ronnie Milsap",
+  "Sheena Easton / Kenny Rogers",
+  "Van Morrison"
+ ]
+}
