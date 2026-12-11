@@ -1,0 +1,54 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-13",
+ "artists": [
+  "Alan Parsons",
+  "Andy Kim",
+  "Bee Gees",
+  "Billy Joel",
+  "Boz Scaggs",
+  "Charlie Dore",
+  "David Gates",
+  "Dr. Hook",
+  "Eddie Kendricks",
+  "Elton John",
+  "Fleetwood Mac",
+  "George Harrison",
+  "Isaac Hayes",
+  "Isley Brothers",
+  "Jackson Browne",
+  "John Denver",
+  "KC & The Sunshine Band",
+  "Kenny Loggins",
+  "Michael McDonald",
+  "New Seekers",
+  "Punch Brothers",
+  "Randy VanWarmer",
+  "Roger Daltrey",
+  "Supremes",
+  "Toby Beau",
+  "VoiceGal"
+ ]
+}
