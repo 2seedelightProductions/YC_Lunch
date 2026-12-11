@@ -1,0 +1,56 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-14",
+ "artists": [
+  "Al Stewart",
+  "Billy Joel",
+  "Billy Preston",
+  "Bob Welch",
+  "Boz Scaggs",
+  "Bryan Adams",
+  "Carole King",
+  "David Crosby",
+  "Foreigner",
+  "Frank Stallone",
+  "Jim Croce",
+  "KC & The Sunshine Band",
+  "Kim Carnes",
+  "Lee Ritenour",
+  "Linda Ronstadt",
+  "Little River Band",
+  "Main Ingredient",
+  "Michael McDonald",
+  "Paul Davis",
+  "Randy Crawford",
+  "Rupert Holmes",
+  "Seals & Croft",
+  "Seals & Crofts",
+  "Simon & Garfunkel",
+  "Supertramp",
+  "Tina Turner",
+  "Tony Orlando & Dawn",
+  "Van Morrison"
+ ]
+}
