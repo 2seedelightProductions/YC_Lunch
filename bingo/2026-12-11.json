@@ -1,0 +1,54 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-11",
+ "artists": [
+  "Al Stewart",
+  "Aretha Franklin",
+  "Association",
+  "Barry Manilow",
+  "Beach Boys",
+  "Bread",
+  "Carly Simon",
+  "Double",
+  "Eric Carmen",
+  "Four Seasons",
+  "Gallery",
+  "George Harrison",
+  "Honey Cone",
+  "Jacksons",
+  "James Taylor",
+  "John Denver",
+  "Kool & The Gang",
+  "Leon Ware",
+  "Nicolette Larson",
+  "Orleans",
+  "Paul Davis",
+  "Pointer Sisters",
+  "Starbuck",
+  "Styx",
+  "Suzi Quatro w Chris Norman",
+  "Terence Boylan"
+ ]
+}
