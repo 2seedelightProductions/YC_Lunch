@@ -1,0 +1,60 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-15",
+ "artists": [
+  "Al Jarreau",
+  "Babys",
+  "Band Aid",
+  "Barbra Streisand",
+  "Beach Boys",
+  "Boz Scaggs",
+  "Carly Simon",
+  "Carole King",
+  "Chi-Lites",
+  "DeBarge",
+  "Don Johnson",
+  "Dr. John",
+  "England Dan & John Ford Coley",
+  "Eric Carmen",
+  "Firefall",
+  "Fleetwood Mac",
+  "Glenn Frey",
+  "Hall & Oates",
+  "Jackson Browne",
+  "James Taylor",
+  "Linda Ronstadt",
+  "Main Ingredient",
+  "Maxine Nightingale",
+  "Michael Johnson",
+  "Neil Young",
+  "Nilsson",
+  "Patrick Swayze",
+  "Patti Austin",
+  "Paul Davis",
+  "Poco",
+  "Roberta Flack",
+  "Temptations"
+ ]
+}
