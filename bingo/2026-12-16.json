@@ -1,0 +1,58 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-16",
+ "artists": [
+  "Al Jarreau",
+  "Andrew Gold",
+  "August Red",
+  "Average White Band",
+  "Billy Paul",
+  "Bob Welch",
+  "Carole King",
+  "Cher",
+  "Cliff Richard",
+  "Crosby, Stills & Nash",
+  "Curtis Mayfield",
+  "Dan Hill",
+  "Doobie Brothers",
+  "Greg Guidry",
+  "Jeff Lorber",
+  "Jennifer Warnes",
+  "Kenny Loggins",
+  "Lyle Lovett",
+  "Main Ingredient",
+  "Moody Blues",
+  "Murray Head",
+  "Peter Cetera",
+  "Peter Gabriel",
+  "Randy Crawford",
+  "Seals & Crofts",
+  "Starbuck",
+  "Steely Dan",
+  "Supremes",
+  "Tyrone Davis",
+  "Walter Egan"
+ ]
+}
