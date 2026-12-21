@@ -1,0 +1,54 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-21",
+ "artists": [
+  "Al Jarreau",
+  "Andy Gibb",
+  "Billy Joel",
+  "Billy Preston",
+  "Carly Simon",
+  "Carpenters",
+  "Donald Fagen",
+  "Double",
+  "Eagles",
+  "Eddie Kendricks",
+  "Eddie Rabbitt",
+  "Eric Carmen",
+  "Gordon Lightfoot",
+  "Honey Cone",
+  "Jefferson Starship",
+  "Joe Cocker",
+  "Lisa Stansfield",
+  "Marty Balin",
+  "Marvin Gaye",
+  "Michael Bolton",
+  "Nick Gilder",
+  "Paul Davis",
+  "Rick Springfield",
+  "Suzi Quatro w Chris Norman",
+  "Terence Boylan",
+  "Toto"
+ ]
+}
