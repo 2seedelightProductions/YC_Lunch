@@ -1,0 +1,54 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-22",
+ "artists": [
+  "ABBA",
+  "Albert Hammond",
+  "Bay City Rollers",
+  "Bob Seger & The Silver Bullet Band",
+  "Bread",
+  "Bruce Hornsby & The Range",
+  "Cheap Trick",
+  "Dave Mason",
+  "Electric Light Orchestra",
+  "Elvis Presley",
+  "Fleetwood Mac",
+  "Foreigner",
+  "Gary Wright",
+  "Gino Vannelli",
+  "Hall & Oates",
+  "John Hall",
+  "John Lennon",
+  "Lee Michaels",
+  "Lisa Stansfield",
+  "Lobo",
+  "Moody Blues",
+  "Nicolette Larson",
+  "Roberta Flack",
+  "Smokey Robinson",
+  "Styx",
+  "The Spinners"
+ ]
+}
