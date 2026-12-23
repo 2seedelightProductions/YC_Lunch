@@ -1,0 +1,52 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-23",
+ "artists": [
+  "Bee Gees",
+  "Billy Joel",
+  "Billy Ocean",
+  "Crystal Gayle",
+  "Dr. Hook",
+  "Eagles",
+  "Elton John",
+  "Gino Vannelli",
+  "Gordon Lightfoot",
+  "KC & The Sunshine Band",
+  "Michael McDonald",
+  "Paul Anka",
+  "Paul Simon",
+  "Robert John",
+  "Roberta Flack",
+  "Rupert Holmes",
+  "Staple Singers",
+  "Starbuck",
+  "Steve Forbert",
+  "Steve Winwood",
+  "Stylistics",
+  "Toby Beau",
+  "Todd Rundgren",
+  "Van Morrison"
+ ]
+}
