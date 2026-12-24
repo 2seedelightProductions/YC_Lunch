@@ -1,0 +1,56 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-24",
+ "artists": [
+  "10cc",
+  "Albert Hammond",
+  "Anne Murray",
+  "Beach Boys",
+  "Billy Joel",
+  "Bryan Adams",
+  "Carl Anderson",
+  "Chicago",
+  "Christopher Cross",
+  "Dr. Hook",
+  "Fleetwood Mac",
+  "George Harrison",
+  "Jackson 5",
+  "Jacksons",
+  "Jefferson Starship",
+  "Jermaine Jackson",
+  "Kenny Loggins",
+  "Little River Band",
+  "Manhattans",
+  "Neil Young",
+  "Paul McCartney",
+  "Poco",
+  "Staple Singers",
+  "Stephen Bishop",
+  "Steve Winwood",
+  "Supremes",
+  "Temptations",
+  "Toto"
+ ]
+}
