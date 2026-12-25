@@ -1,0 +1,72 @@
+{
+ "show": "Yacht Club Lunch",
+ "size": 4,
+ "airings": [
+  {
+   "label": "noon",
+   "start": "12:00",
+   "minutes": 60
+  },
+  {
+   "label": "midnight re-air",
+   "start": "24:00",
+   "minutes": 60
+  }
+ ],
+ "moments": [
+  "The Birthday Beat",
+  "A Deep Dive",
+  "Yacht Rock Rock Block",
+  "Capt. Hugh says “Studio Sea”",
+  "702-YR-YACHT",
+  "A YCLB birthday shout-out",
+  "Capt. Hugh’s Final Thought"
+ ],
+ "date": "2026-12-25",
+ "artists": [
+  "Air Supply",
+  "Alice Cooper",
+  "America",
+  "August Red",
+  "Benjamin Wagner",
+  "Bob Welch",
+  "Candy Store",
+  "Carla Thomas",
+  "Carpenters",
+  "Chicago",
+  "Cool Yule Band",
+  "Creedence Clearwater Revival",
+  "Dan Fogelberg",
+  "Dionne Warwick",
+  "Donny Osmond",
+  "Drop",
+  "Earth, Wind & Fire",
+  "Ensign",
+  "Gary Wright",
+  "Jefferson Starship",
+  "John Denver And The Muppets",
+  "John Mueller",
+  "Johnny Maestro & The Brooklyn Bridge",
+  "Little River Band",
+  "Lobo",
+  "Michael McDonald",
+  "Moody Blues",
+  "Mulliniks Fam",
+  "Nat King Cole",
+  "Orleans",
+  "Parlor Tricks",
+  "Paul Davis",
+  "Peter Cetera",
+  "Rebecca Spencer",
+  "Sheryl Crow",
+  "Simon & Garfunkel",
+  "Squeeze",
+  "Sung",
+  "Supremes",
+  "The Eagles",
+  "VoiceGal",
+  "Willie Nelson",
+  "XMAS_BZ",
+  "Y La Bamba"
+ ]
+}
